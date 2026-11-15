@@ -16,24 +16,29 @@ renderer.setSize(500, 500);
 root.appendChild(renderer.domElement);
 
 // Lighting
-const ambientLight = new THREE.AmbientLight(0xffffff, 2);
+const ambientLight = new THREE.AmbientLight(0xffffff, 1);
 scene.add(ambientLight);
 
 const directionalLight = new THREE.DirectionalLight(0xffffff, 2);
 directionalLight.position.set(5, 5, 5);
 scene.add(directionalLight);
 
+// Load GLB model
 const loader = new GLTFLoader();
 const card_url = '/assets/BusinessCard.glb';
-
 let card;
-
-// Load GLB model
 loader.load(card_url, (gltf) => {
 	card = gltf.scene;
 	scene.add(card);
     card.scale.set(4, 4, 4);
 	card.rotation.z = -90;
+
+	card.traverse((child) => {
+  if (child.isMesh) {
+    child.material.metalness = 0;
+    child.material.needsUpdate = true;
+  }
+});
 },
 undefined,
 (error) => {
@@ -41,6 +46,7 @@ undefined,
 	}
 );
 
+// Rotate card on World axis
 const axis = new THREE.Vector3(0, 1, 0);
 const angle = Math.PI / 2 * 0.005;
 
