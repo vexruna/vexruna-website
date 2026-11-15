@@ -7,16 +7,15 @@ The site will be using 3D models aligned to center-right side of the viewport.
 
 On the left side there will be a navigation column of **home**, **projects** and **about** categories and more.
 
-Clicking those categories will open a list of website sections that can be vertically scrolled.
+Clicking some of those categories will open a list of website sections to choose from e.g. ``projects > project 1, project 2...``
 You can go back to the main list by clicking the back button.
 
-Scrolling or clicking those sections will also scroll the center of the screen by snapping between those entries instead of slowly dragging the text up and down.
-
-Center of the screen will contain text of the selected section.
+Scrolling or clicking those sections will switch the content of the main column.
+Bonus: Scrolling inputs select sections up and down and navigation with keyboard only.
 
 The home tab will have a brief introduction describing who I am and what I do with a rotating business card with my logo on it displayed next to it.
 
-Projects tab will be a list of things I worked on, either by accompanied with a unique model or with a playing card designed after the project it describes (e.g. [Hexmoon](https://github.com/hexmoon-dev) is a tarot card with its logo on the back).
+Projects tab will contain a list of things I worked on, either by accompanied with a unique model or with a playing card designed after the project it describes (e.g. [Hexmoon](https://github.com/hexmoon-dev) is a tarot card with its logo on the back).
 
 About section tells about the website with links to my socials and this GitHub repository.
 For its model I am considering using a radio transmitter.

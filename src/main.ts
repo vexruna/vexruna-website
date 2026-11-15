@@ -24,27 +24,31 @@ directionalLight.position.set(5, 5, 5);
 scene.add(directionalLight);
 
 const loader = new GLTFLoader();
-const suzanne_url = '/assets/suzanne.glb';
+const card_url = '/assets/BusinessCard.glb';
 
-let suzanne;
+let card;
 
 // Load GLB model
-loader.load(suzanne_url, (gltf) => {
-	suzanne = gltf.scene;
-	scene.add(suzanne);
-    suzanne.scale.set(1, 1, 1);
+loader.load(card_url, (gltf) => {
+	card = gltf.scene;
+	scene.add(card);
+    card.scale.set(4, 4, 4);
+	card.rotation.z = -90;
 },
 undefined,
 (error) => {
-		console.error('Suzanne did not load:', error);
+		console.error('BusinessCard did not load:', error);
 	}
 );
+
+const axis = new THREE.Vector3(0, 1, 0);
+const angle = Math.PI / 2 * 0.005;
 
 function animate() {
   requestAnimationFrame(animate);
 
-  if (suzanne) {
-    suzanne.rotation.y += 0.005;
+  if (card) {
+	card.rotateOnWorldAxis(axis, angle);
   }
   renderer.render(scene, camera);
 }
