@@ -9,12 +9,12 @@
   --background-modifier-border: #6d6d6d;
   --background-modifier-form-field: #191721;
   --background-modifier-form-field-highlighted: #1f1d2b;
-  --background-modifier-box-shadow: #110f18;
+  --background-modifier-box-shadow: #000000;
   --background-modifier-success: rgba(162, 119, 255, 0.15);
   --background-modifier-error:  rgba(255, 103, 103, 0.15);
   --background-modifier-error-rgb: 255,103,103;
   --background-modifier-error-hover: rgba(255, 103, 103, 0.25);
-  --background-modifier-cover:  rgba(17, 15, 24, 0.6);
+  --background-modifier-cover:  rgba(0, 0, 0, 0.6);
 
   /* Text colors */
   --text-normal:                #edecee;
@@ -51,7 +51,7 @@
   /* Navigation */
   --nav-item-color:             #edecee;
   --nav-item-color-hover:       #edecee;
-  --nav-item-color-active:      #15141b;
+  --nav-item-color-active:      #a277ff;
   --nav-item-background-hover:  #322e48;
   --nav-item-background-active: rgba(162, 119, 255, 0.12);
   --nav-collapse-icon-color:    #6d6d6d;
@@ -199,7 +199,7 @@
   /* Navigation */
   --nav-item-color:             #4a4358;
   --nav-item-color-hover:       #15141b;
-  --nav-item-color-active:      #ffffff;
+  --nav-item-color-active:      #6f4bb8;
   --nav-item-background-hover:  #e3dcee;
   --nav-item-background-active: rgba(111, 75, 184, 0.1);
   --nav-collapse-icon-color:    #756b86;

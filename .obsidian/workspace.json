@@ -15,7 +15,10 @@
               "state": {
                 "file": "readme.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "readme"
@@ -191,12 +194,12 @@
   "active": "045dc450c2b402d4",
   "lastOpenFiles": [
     "sketch.png",
+    "readme.md",
     "public/favicon.svg",
     "public/icons.svg",
     "src/assets/hero.png",
     "src/assets/vite.svg",
     "src/assets/react.svg",
-    "readme.md",
     "tsconfig.json",
     "public_html/img",
     "public_html/index.html~",
