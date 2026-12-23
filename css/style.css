@@ -98,6 +98,29 @@ img {
 	vertical-align: middle;
 }
 
+.logo-github:hover,
+.logo-twitter:hover,
+.logo-youtube:hover,
+.logo-discord:hover {
+	content: linear-gradient(red, red);
+}
+
+.logo-github:hover {
+	mask: url("/../assets/github.svg") center / contain no-repeat;
+}
+
+.logo-twitter:hover {
+	mask: url("/../assets/twitter.svg") center / contain no-repeat;
+}
+
+.logo-youtube:hover {
+	mask: url("/../assets/youtube.svg") center / contain no-repeat;
+}
+
+.logo-discord:hover {
+	mask: url("/../assets/discord.svg") center / contain no-repeat;
+}
+
 #back:hover {
 	background-color: red;
 }
