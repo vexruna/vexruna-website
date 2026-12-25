@@ -2,18 +2,39 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 const root = document.querySelector("#model");
 
+// Renderer
+const renderer = new THREE.WebGLRenderer();
+renderer.setSize(500, 500);
+root.appendChild(renderer.domElement);
+
 // Scene
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x000000);
 
 // Camera
 const camera = new THREE.PerspectiveCamera( 75, 500/500 , 0.1, 1000 );
+camera.aspect = 1/1;
 camera.position.z = 3;
 
-// Renderer
-const renderer = new THREE.WebGLRenderer();
-renderer.setSize(500, 500);
-root.appendChild(renderer.domElement);
+function resizeRendererToDisplaySize(renderer) {
+  const canvas = renderer.domElement;
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  const needResize = canvas.width !== width || canvas.height !== height;
+  if (needResize) {
+    renderer.setSize(width, height, false);
+  }
+  return needResize;
+}
+
+function render(time) {
+	time *= 0.001;
+	if (resizeRendererToDisplaySize(renderer)) {
+		const canvas = renderer.domElement;
+		camera.aspect = canvas.clientWidth / canvas.clientHeight;
+		camera.updateProjectionMatrix();
+	}
+}
 
 // Lighting
 const ambientLight = new THREE.AmbientLight(0xffffff, 1);

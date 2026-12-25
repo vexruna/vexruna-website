@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&family=New+Rocker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Martian+Mono:wght@100..800&display=swap');
 
 body {
 	margin: 0;
@@ -10,9 +9,11 @@ body {
 	flex-flow: row nowrap;
 	justify-content: space-between;
 	gap: 69px;
-	font-family: "Martian Mono", monospace;
+	font-family: "Didact Gothic", sans-serif;
+	font-size: 34px;
 	opacity: 0;
 	animation: fadeIn 1s forwards;
+	height: 100vh;
 }
 
 @keyframes fadeIn {
@@ -31,7 +32,6 @@ nav {
 	flex-flow: column nowrap;
 	align-items: center;
 	justify-content: center;
-	height: 100vh;
 	flex: 1 0 200px;
 }
 
@@ -59,13 +59,8 @@ nav {
 	font-size: 36px;
 }
 
-h1,
-h2,
 button {
-	font-family: "New Rocker", system-ui;
-}
-
-button {
+	font-family: "Martian Mono", monospace;
 	background-color: black;
 	color: white;
 	border: 0;
@@ -80,19 +75,15 @@ button:hover {
 #back {
 	align-self: flex-start;
 	height: 64px;
+	width: 64px;
 	margin: 0;
 	padding: 0;
 	background-color: white;
 }
 
-.title {
-	display: flex;
-	align-items: center;
-}
-
 img {
-	height: 64px;
-	width: 64px;
+	height: 48px;
+	width: 48px;
 	margin: 0;
 	padding: 0;
 	vertical-align: middle;
@@ -138,19 +129,87 @@ section {
 	flex-flow: column nowrap;
 	justify-content: center;
 	align-items: flex-start;
-	font-size: 34px;
 	opacity: 0;
 	animation: fadeIn 1s forwards;
 }
 
+p {
+	width: 100%;
+	text-align: center;
+}
+
+.social-links {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	gap: 34px;
+}
+
 #model {
 	position: sticky;
-	display: flex;
 	top: 0;
-	height: 100vh;
-	flex-flow: column nowrap;
+	display: flex;
 	align-items: center;
-	justify-content: center;
-	opacity: 0;
 	animation: fadeIn 1s forwards;
+}
+
+@media (max-width: 800px) {
+	body {
+		flex-flow: column nowrap;
+		gap: 0;
+	}
+
+	nav {
+		flex: 1 1 100px;
+	}
+
+	main {
+		margin: 12px;
+	}
+
+	.title {
+		flex-flow: row nowrap;
+		justify-content: center;
+		width: 100%;
+	}
+
+	.social-links {
+		display: flex;
+		width: 100%;
+		gap: 16px;
+		flex-flow: row nowrap;
+		justify-content: center;
+	}
+
+	#nav-level1,
+	#nav-level2 {
+		flex-flow: row wrap;
+	}
+
+	#nav-level1>button {
+		font-size: 20px;
+	}
+
+	#nav-level2>button {
+		font-size: 16px;
+	}
+
+	section {
+		font-size: 16px;
+		margin: 8px;
+	}
+
+	#model {
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		transform: translate(-50%, -50%);
+		z-index: -1;
+	}
+
+	#model>canvas {
+		max-width: 500px;
+		aspect-ratio: 1/1;
+		opacity: 30%;
+	}
 }
