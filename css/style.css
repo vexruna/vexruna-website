@@ -148,6 +148,8 @@ p {
 #model {
 	position: sticky;
 	top: 0;
+	width: 100%;
+	height: auto;
 	flex: 0 1 500px;
 	display: flex;
 	align-items: center;
@@ -156,6 +158,7 @@ p {
 
 #model>canvas {
 	width: 100%;
+	aspect-ratio: 1/1;
 }
 
 @media (max-width: 800px) {
