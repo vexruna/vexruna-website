@@ -26,13 +26,13 @@ nav {
 	position: sticky;
 	left: 0;
 	top: 0;
-	padding: 0;
+	padding: 34px;
 	margin: 0;
 	display: flex;
 	flex-flow: column nowrap;
 	align-items: center;
 	justify-content: center;
-	flex: 1 0 200px;
+	flex: 0 0 300px;
 }
 
 #nav-level1 {
@@ -120,7 +120,7 @@ main {
 	display: flex;
 	flex-flow: column nowrap;
 	gap: 100px;
-	flex: 1 0 600px;
+	flex: 1 1 600px;
 }
 
 section {
@@ -148,9 +148,14 @@ p {
 #model {
 	position: sticky;
 	top: 0;
+	flex: 0 1 500px;
 	display: flex;
 	align-items: center;
 	animation: fadeIn 1s forwards;
+}
+
+#model>canvas {
+	width: 100%;
 }
 
 @media (max-width: 800px) {
@@ -208,8 +213,6 @@ p {
 	}
 
 	#model>canvas {
-		max-width: 500px;
-		aspect-ratio: 1/1;
 		opacity: 30%;
 	}
 }
